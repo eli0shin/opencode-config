@@ -41,20 +41,6 @@
       "disabled": true
     }
   },
-  "provider": {
-    "anthropic": {
-      "models": {
-        "claude-opus-4-1-20250805": {
-          "options": {
-            "thinking": {
-              "type": "enabled",
-              "budgetTokens": 12000,
-            },
-          },
-        },
-      },
-    }
-  },
   "formatter":{
     "prettier": {
       "disabled": true
